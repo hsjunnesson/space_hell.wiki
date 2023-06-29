@@ -5,3 +5,4 @@ The wiki section is a repository of notes during the development.
 ### Notes
 
 - [Slow start bug](https://github.com/hsjunnesson/space_hell/wiki/Slow-start-bug)
+- [Analyzing build log](https://github.com/hsjunnesson/space_hell/wiki/Analyzing-build-log)
