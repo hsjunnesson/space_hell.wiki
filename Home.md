@@ -2,6 +2,8 @@ This project is an exploration of using LLMs to help or simplify programming a s
 
 The wiki section is a repository of notes during the development.
 
+### Tools & frameworks
+
 I will primarily be using Cody and ChatGPT version 3.5 and 4.
 
 Cody is an an extension for Visual Studio Code that is part of an application called SourceGraph. https://about.sourcegraph.com/cody
