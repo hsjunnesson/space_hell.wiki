@@ -8,14 +8,6 @@ The code at this point is available at [tag bug_vel_mag](https://github.com/hsju
 
 ## Cody
 
-https://about.sourcegraph.com/cody
-
-Cody is an an extension for Visual Studio Code that is part of an application called SourceGraph. You 
- use a prompt-based UI to gain insights, ask for code help, etc.
-The benefits of using Cody is that it uses SourceGraph to figure out which relevant source files to send into ChatGPT and get a response that, according to the website allows the tool to:
-
-> Answer code questions and writes code for you by reading your entire codebase and the code graph.
-
 I asked Cody:
 
 > An issue I have with this code is that when I hold down an arrow key to apply force to move the player, it takes a few seconds to start moving. But if I hold down two arrow keys for diagonal movement, it starts moving immediately. Why is that?
