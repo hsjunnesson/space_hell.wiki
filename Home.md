@@ -19,3 +19,5 @@ For ChatGPT, I mostly had to ask questions, then copy and paste source files int
 
 - [Slow start bug](https://github.com/hsjunnesson/space_hell/wiki/Slow-start-bug)
 - [Analyzing build log](https://github.com/hsjunnesson/space_hell/wiki/Analyzing-build-log)
+- [Simple feature](https://github.com/hsjunnesson/space_hell/wiki/Simple-feature)
+
