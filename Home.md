@@ -21,5 +21,5 @@ These pages document cases where I use the AI tools to help fix bugs or implemen
 
 - [Slow start bug](https://github.com/hsjunnesson/space_hell/wiki/Slow-start-bug)
 - [Analyzing build log](https://github.com/hsjunnesson/space_hell/wiki/Analyzing-build-log)
-- [Simple feature](https://github.com/hsjunnesson/space_hell/wiki/Simple-feature)
+- [Simple random background feature](https://github.com/hsjunnesson/space_hell/wiki/Simple-feature)
 
