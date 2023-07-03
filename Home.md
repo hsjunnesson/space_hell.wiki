@@ -17,6 +17,8 @@ For ChatGPT, I mostly had to ask questions, then copy and paste source files int
 
 ### Notes
 
+These pages document cases where I use the AI tools to help fix bugs or implement new features. They're ordered chronologically during the development of the project.
+
 - [Slow start bug](https://github.com/hsjunnesson/space_hell/wiki/Slow-start-bug)
 - [Analyzing build log](https://github.com/hsjunnesson/space_hell/wiki/Analyzing-build-log)
 - [Simple feature](https://github.com/hsjunnesson/space_hell/wiki/Simple-feature)
